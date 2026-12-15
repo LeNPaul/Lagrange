@@ -1,1 +1,1 @@
-Sitemap: http://localhost:4000/actividad21-2A/sitemap.xml
+Sitemap: https://vosko2049.github.io/actividad21-2A/sitemap.xml

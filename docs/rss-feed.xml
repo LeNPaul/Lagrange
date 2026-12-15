@@ -14,8 +14,8 @@
 </description>
 				
 				<pubDate>Wed, 18 Nov 2026 10:00:00 +0000</pubDate>
-				<link>http://localhost:4000/instalar-apache-en-ubuntu</link>
-				<guid isPermaLink="true">http://localhost:4000/instalar-apache-en-ubuntu</guid>
+				<link>https://vosko2049.github.io/instalar-apache-en-ubuntu</link>
+				<guid isPermaLink="true">https://vosko2049.github.io/instalar-apache-en-ubuntu</guid>
 			</item>
 		
 			<item>
@@ -33,8 +33,8 @@ curl &lt;span class=&quot;nt&quot;&gt;-I&lt;/span&gt; http://localhost:8080
 </description>
 				
 				<pubDate>Thu, 15 Oct 2026 19:00:00 +0000</pubDate>
-				<link>http://localhost:4000/mi-primer-contenedor-docker</link>
-				<guid isPermaLink="true">http://localhost:4000/mi-primer-contenedor-docker</guid>
+				<link>https://vosko2049.github.io/mi-primer-contenedor-docker</link>
+				<guid isPermaLink="true">https://vosko2049.github.io/mi-primer-contenedor-docker</guid>
 			</item>
 		
 	</channel>
