@@ -15,7 +15,7 @@ paginate:            5
 
 # Build settings
 url: "https://vosko2049.github.io"
-baseurl: "/actividad21-2A"
+baseurl: "/actividad21-2A/"
 destination: docs
 markdown:            kramdown
 highlighter:         rouge
