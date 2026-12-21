@@ -1,23 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://vosko2049.github.io/actividad21-2A/feed.xml" rel="self" type="application/atom+xml" /><link href="https://vosko2049.github.io/actividad21-2A/" rel="alternate" type="text/html" /><updated>2026-12-21T21:16:31+01:00</updated><id>https://vosko2049.github.io/actividad21-2A/feed.xml</id><title type="html">Actividad21-2A</title><subtitle>a minimalist Jekyll theme</subtitle><author><name>Bosco Perez</name></author><entry><title type="html">Instalar Apache en Ubuntu Server</title><link href="https://vosko2049.github.io/actividad21-2A/instalar-apache-en-ubuntu" rel="alternate" type="text/html" title="Instalar Apache en Ubuntu Server" /><published>2026-11-18T11:00:00+01:00</published><updated>2026-11-18T11:00:00+01:00</updated><id>https://vosko2049.github.io/actividad21-2A/instalar-apache-en-ubuntu</id><content type="html" xml:base="https://vosko2049.github.io/actividad21-2A/instalar-apache-en-ubuntu"><![CDATA[<p>En esta práctica instalamos el servidor web Apache y comprobamos que responde en el puerto 80.</p>
-
-<p>##Instalación</p>
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">sudo </span>apt update
-<span class="nb">sudo </span>apt <span class="nb">install </span>apache2
-<span class="nb">sudo </span>systemctl <span class="nb">enable</span> <span class="nt">--now</span> apache2
-</code></pre></div></div>
-
-<p>##Comprobación</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>systemctl status apache2
-curl <span class="nt">-I</span> http://localhost
-</code></pre></div></div>
-
-<p>Si todo va bien, el navegador mostrará la página <em>It works!</em>
-(insertar imágenes apache-it-works.png, apache-logo.png).</p>]]></content><author><name>Bosco Perez</name></author><category term="servidores" /><category term="apache" /><category term="ubuntu" /><category term="http" /><summary type="html"><![CDATA[En esta práctica instalamos el servidor web Apache y comprobamos que responde en el puerto 80.]]></summary></entry><entry><title type="html">Mi primer contenedor Docker</title><link href="https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker" rel="alternate" type="text/html" title="Mi primer contenedor Docker" /><published>2026-10-15T21:00:00+02:00</published><updated>2026-10-15T21:00:00+02:00</updated><id>https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker</id><content type="html" xml:base="https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker"><![CDATA[<p><img src="/actividad21-2A/assets/images/posts/docker/portada-docker.jpg" alt="page.imagen_alt" /> 
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://vosko2049.github.io/actividad21-2A/feed.xml" rel="self" type="application/atom+xml" /><link href="https://vosko2049.github.io/actividad21-2A/" rel="alternate" type="text/html" hreflang="es" /><updated>2026-12-21T23:04:43+01:00</updated><id>https://vosko2049.github.io/actividad21-2A/feed.xml</id><title type="html">Apuntes de IAW</title><subtitle>Apuntes de IAW: servidores web, contenedores y despliegue</subtitle><author><name>Bosco Pérez Sañudo</name></author><entry><title type="html">Mi primer contenedor Docker</title><link href="https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker" rel="alternate" type="text/html" title="Mi primer contenedor Docker" /><published>2026-10-15T21:00:00+02:00</published><updated>2026-10-15T21:00:00+02:00</updated><id>https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker</id><content type="html" xml:base="https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker"><![CDATA[<p><img src="/actividad21-2A/assets/img/docker.svg" alt="Portada del post sobre Docker" /> 
 Levantamos un servidor Nginx dentro de un contenedor en un solo comando.</p>
 <h2 id="arrancar-el-contenedor">Arrancar el contenedor</h2>
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>docker run <span class="nt">-d</span> <span class="nt">--name</span> web <span class="nt">-p</span> 8080:80 nginx
 curl <span class="nt">-I</span> http://localhost:8080
 </code></pre></div></div>
 <h2 id="cómo-funciona">Cómo funciona</h2>
-<p>(insertar imágen docker-arquitectura.png).</p>]]></content><author><name>Bosco Perez</name></author><category term="contenedores" /><category term="docker" /><category term="nginx" /><summary type="html"><![CDATA[Levantamos un servidor Nginx dentro de un contenedor en un solo comando. Arrancar el contenedor docker run -d --name web -p 8080:80 nginx curl -I http://localhost:8080 Cómo funciona (insertar imágen docker-arquitectura.png).]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://vosko2049.github.io/actividad21-2A/assets/images/posts/docker/portada-docker.jpg" /><media:content medium="image" url="https://vosko2049.github.io/actividad21-2A/assets/images/posts/docker/portada-docker.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<p>El contenedor ejecuta Nginx y publica su puerto 80 en el puerto 8080 del equipo anfitrión.</p>]]></content><author><name>Bosco Pérez Sañudo</name></author><category term="contenedores" /><category term="docker" /><category term="nginx" /><summary type="html"><![CDATA[Levantamos un servidor Nginx dentro de un contenedor en un solo comando. Arrancar el contenedor docker run -d --name web -p 8080:80 nginx curl -I http://localhost:8080 Cómo funciona El contenedor ejecuta Nginx y publica su puerto 80 en el puerto 8080 del equipo anfitrión.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://vosko2049.github.io/actividad21-2A/docker.svg" /><media:content medium="image" url="https://vosko2049.github.io/actividad21-2A/docker.svg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Instalar Apache en Ubuntu Server</title><link href="https://vosko2049.github.io/actividad21-2A/instalar-apache-en-ubuntu" rel="alternate" type="text/html" title="Instalar Apache en Ubuntu Server" /><published>2026-10-01T12:00:00+02:00</published><updated>2026-10-01T12:00:00+02:00</updated><id>https://vosko2049.github.io/actividad21-2A/instalar-apache-en-ubuntu</id><content type="html" xml:base="https://vosko2049.github.io/actividad21-2A/instalar-apache-en-ubuntu"><![CDATA[<p>En esta práctica instalamos el servidor web Apache y comprobamos que responde en el puerto 80.</p>
+
+<h2 id="instalación">Instalación</h2>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">sudo </span>apt update
+<span class="nb">sudo </span>apt <span class="nb">install </span>apache2
+<span class="nb">sudo </span>systemctl <span class="nb">enable</span> <span class="nt">--now</span> apache2
+</code></pre></div></div>
+
+<h2 id="comprobación">Comprobación</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>systemctl status apache2
+curl <span class="nt">-I</span> http://localhost
+</code></pre></div></div>
+
+<p>Si todo va bien, el navegador mostrará la página <em>It works!</em>
+<img src="/actividad21-2A/assets/img/apache.svg" alt="Servidor web en funcionamiento" /></p>]]></content><author><name>Bosco Pérez Sañudo</name></author><category term="servidores" /><category term="apache" /><category term="ubuntu" /><category term="http" /><summary type="html"><![CDATA[En esta práctica instalamos el servidor web Apache y comprobamos que responde en el puerto 80.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://vosko2049.github.io/actividad21-2A/apache.svg" /><media:content medium="image" url="https://vosko2049.github.io/actividad21-2A/apache.svg" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>

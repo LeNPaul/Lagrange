@@ -23,10 +23,22 @@ permalink:           /:title
 plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
 
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
-title:		           'Actividad21-2A'
-description:	       'a minimalist Jekyll theme'
-author:              'Bosco Perez'
+title:               'Apuntes de IAW'
+lang:                es
+timezone:            Europe/Madrid
+description:       'Apuntes de IAW: servidores web, contenedores y despliegue'
+author:              'Bosco Pérez Sañudo'
 
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
 #feed:
 #  path: rss-feed.xml
+
+exclude:
+  - amplify.yml
+  - _config.aws.yml
+  - vendor
+  - README.md
+  - LICENSE.md
+  - lagrange.gemspec
+  - Gemfile
+  - Gemfile.lock

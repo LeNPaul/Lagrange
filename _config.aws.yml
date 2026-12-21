@@ -1,0 +1,10 @@
+# Configuración solo para AWS Amplify (ejercicio 2B).
+# Se combina con _config.yml: bundle exec jekyll build --config _config.yml,_config.aws.yml
+# En Amplify el sitio vive en la raíz del dominio, sin subcarpeta.
+baseurl: ""
+# TODO: sustituir por la URL que dé Amplify, por ejemplo https://main.XXXX.amplifyapp.com
+url: ""
+destination: _site
+exclude:
+  - vendor
+  - docs

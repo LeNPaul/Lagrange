@@ -3,7 +3,7 @@
   <head>
   <title>
     
-      Mi primer contenedor Docker | Actividad21-2A
+      Mi primer contenedor Docker | Apuntes de IAW
     
   </title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,9 +11,9 @@
   <link rel="stylesheet" href="/actividad21-2A/assets/css/main.css">
   <link rel="stylesheet" href="/actividad21-2A/assets/css/syntax.css">
   <!-- Use Atom -->
-  <link type="application/atom+xml" rel="alternate" href="https://vosko2049.github.io/actividad21-2A/feed.xml" title="Actividad21-2A" />
+  <link type="application/atom+xml" rel="alternate" href="https://vosko2049.github.io/actividad21-2A/feed.xml" title="Apuntes de IAW" />
   <!-- Use RSS-2.0 -->
-  <!--<link href="/rss-feed.xml" type="application/rss+xml" rel="alternate" title="Actividad21-2A | a minimalist Jekyll theme"/>
+  <!--<link href="/actividad21-2A/rss-feed.xml" type="application/rss+xml" rel="alternate" title="Apuntes de IAW | Apuntes de IAW: servidores web, contenedores y despliegue"/>
   //-->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT+Serif:400,400italic,700%7CPT+Sans:400">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Code+Pro">
@@ -33,31 +33,31 @@
   (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
   m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
   })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-  ga('create', 'UA-112060364-1', 'auto');
+  ga('create', '', 'auto');
   ga('send', 'pageview');
 </script>
 
   <!-- Use Jekyll SEO plugin -->
   <!-- Begin Jekyll SEO tag v2.9.1 -->
-<title>Mi primer contenedor Docker | Actividad21-2A</title>
+<title>Mi primer contenedor Docker | Apuntes de IAW</title>
 <meta name="generator" content="Jekyll v4.4.1" />
 <meta property="og:title" content="Mi primer contenedor Docker" />
-<meta name="author" content="Bosco Perez" />
-<meta property="og:locale" content="en_US" />
-<meta name="description" content="Levantamos un servidor Nginx dentro de un contenedor en un solo comando. Arrancar el contenedor docker run -d --name web -p 8080:80 nginx curl -I http://localhost:8080 Cómo funciona (insertar imágen docker-arquitectura.png)." />
-<meta name="twitter:description" property="og:description" content="Levantamos un servidor Nginx dentro de un contenedor en un solo comando. Arrancar el contenedor docker run -d --name web -p 8080:80 nginx curl -I http://localhost:8080 Cómo funciona (insertar imágen docker-arquitectura.png)." />
+<meta name="author" content="Bosco Pérez Sañudo" />
+<meta property="og:locale" content="es" />
+<meta name="description" content="Levantamos un servidor Nginx dentro de un contenedor en un solo comando. Arrancar el contenedor docker run -d --name web -p 8080:80 nginx curl -I http://localhost:8080 Cómo funciona El contenedor ejecuta Nginx y publica su puerto 80 en el puerto 8080 del equipo anfitrión." />
+<meta name="twitter:description" property="og:description" content="Levantamos un servidor Nginx dentro de un contenedor en un solo comando. Arrancar el contenedor docker run -d --name web -p 8080:80 nginx curl -I http://localhost:8080 Cómo funciona El contenedor ejecuta Nginx y publica su puerto 80 en el puerto 8080 del equipo anfitrión." />
 <link rel="canonical" href="https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker" />
 <meta property="og:url" content="https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker" />
-<meta property="og:site_name" content="Actividad21-2A" />
-<meta property="og:image" content="https://vosko2049.github.io/actividad21-2A/assets/images/posts/docker/portada-docker.jpg" />
+<meta property="og:site_name" content="Apuntes de IAW" />
+<meta property="og:image" content="https://vosko2049.github.io/actividad21-2A/docker.svg" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2026-10-15T21:00:00+02:00" />
 <meta property="article:modified_time" content="2026-10-15T21:00:00+02:00" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="https://vosko2049.github.io/actividad21-2A/assets/images/posts/docker/portada-docker.jpg" />
+<meta name="twitter:image" content="https://vosko2049.github.io/actividad21-2A/docker.svg" />
 <meta name="twitter:title" content="Mi primer contenedor Docker" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Bosco Perez"},"dateModified":"2026-10-15T21:00:00+02:00","datePublished":"2026-10-15T21:00:00+02:00","description":"Levantamos un servidor Nginx dentro de un contenedor en un solo comando. Arrancar el contenedor docker run -d --name web -p 8080:80 nginx curl -I http://localhost:8080 Cómo funciona (insertar imágen docker-arquitectura.png).","headline":"Mi primer contenedor Docker","image":"https://vosko2049.github.io/actividad21-2A/assets/images/posts/docker/portada-docker.jpg","mainEntityOfPage":{"@type":"WebPage","@id":"https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker"},"url":"https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Bosco Pérez Sañudo"},"dateModified":"2026-10-15T21:00:00+02:00","datePublished":"2026-10-15T21:00:00+02:00","description":"Levantamos un servidor Nginx dentro de un contenedor en un solo comando. Arrancar el contenedor docker run -d --name web -p 8080:80 nginx curl -I http://localhost:8080 Cómo funciona El contenedor ejecuta Nginx y publica su puerto 80 en el puerto 8080 del equipo anfitrión.","headline":"Mi primer contenedor Docker","image":"https://vosko2049.github.io/actividad21-2A/docker.svg","mainEntityOfPage":{"@type":"WebPage","@id":"https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker"},"url":"https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker"}</script>
 <!-- End Jekyll SEO tag -->
 
 </head>
@@ -66,38 +66,35 @@
     <div class="container">
       <header class="header">
   <h3 class="header-title">
-    <a href="/">Actividad21-2A</a>
-    <small class="header-subtitle">a minimalist Jekyll theme</small>
+    <a href="/actividad21-2A/">Apuntes de IAW</a>
+    <small class="header-subtitle">Apuntes de IAW: servidores web, contenedores y despliegue</small>
     <div class="menu">
   <nav class="menu-content">
     
-      <a href="/about.html">About</a>
+      <a href="/actividad21-2A/about.html">Sobre mí</a>
     
-      <a href="/writing.html">Writing</a>
+      <a href="/actividad21-2A/writing.html">Artículos</a>
     
-      <a href="/contact.html">Contact</a>
+      <a href="/actividad21-2A/proyectos.html">Proyectos</a>
+    
+      <a href="/actividad21-2A/contact.html">Contacto</a>
     
   </nav>
   <nav class="social-icons">
     
   
   
-    <a href="https://www.github.com/lenpaul" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
+    <a href="https://github.com/vosko2049" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
   
 
   
   
-    <a href="https://twitter.com/paululele" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+    <a href="https://twitter.com/Vosko_2049" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a>
   
 
   
   
-    <a href="http://www.linkedin.com/in/lenpaul/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-  
-
-  
-  
-    <a href="mailto:l.nguyen.paul@gmail.com" target="_blank"><i class="fa fa-envelope" aria-hidden="true"></i></a>
+    <a href="mailto:boscopsanudo@gmail.com" target="_blank"><i class="fa fa-envelope" aria-hidden="true"></i></a>
   
 
   
@@ -116,44 +113,44 @@
   Mi primer contenedor Docker
 </h1>
 
-  <img src="/assets/img/assets/images/posts/docker/portada-docker.jpg">
+  <img src="/actividad21-2A/assets/img/docker.svg">
 
 <article>
-  <p><img src="/actividad21-2A/assets/images/posts/docker/portada-docker.jpg" alt="page.imagen_alt" /> 
+  <p><img src="/actividad21-2A/assets/img/docker.svg" alt="Portada del post sobre Docker" /> 
 Levantamos un servidor Nginx dentro de un contenedor en un solo comando.</p>
 <h2 id="arrancar-el-contenedor">Arrancar el contenedor</h2>
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>docker run <span class="nt">-d</span> <span class="nt">--name</span> web <span class="nt">-p</span> 8080:80 nginx
 curl <span class="nt">-I</span> http://localhost:8080
 </code></pre></div></div>
 <h2 id="cómo-funciona">Cómo funciona</h2>
-<p>(insertar imágen docker-arquitectura.png).</p>
+<p>El contenedor ejecuta Nginx y publica su puerto 80 en el puerto 8080 del equipo anfitrión.</p>
 
 </article>
 
   <span class="post-date">
-  Written on
+  Publicado el
   
   October
   15th,
   2026
   by
   
-    Bosco Perez
+    Bosco Pérez Sañudo
   
 </span>
 
 
 
-  <div class="post-date">Feel free to share!</div>
+  <div class="post-date">Comparte esta entrada:</div>
 <div class="sharing-icons">
-  <a href="https://twitter.com/intent/tweet?text=Mi primer contenedor Docker&amp;url=/mi-primer-contenedor-docker" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a>
-  <a href="https://www.facebook.com/sharer/sharer.php?u=/mi-primer-contenedor-docker&amp;title=Mi primer contenedor Docker" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+  <a href="https://twitter.com/intent/tweet?text=Mi primer contenedor Docker&amp;url=https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker&amp;title=Mi primer contenedor Docker" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a>
 </div>
 
 
 
   <div class="related">
-  <h1 >You may also enjoy:</h1>
+  <h1 >También te puede interesar:</h1>
   
   <ul class="related-posts">
     
@@ -178,22 +175,17 @@ curl <span class="nt">-I</span> http://localhost:8080
   
   
   
-    <a href="https://www.github.com/lenpaul" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
+    <a href="https://github.com/vosko2049" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
   
 
   
   
-    <a href="https://twitter.com/paululele" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+    <a href="https://twitter.com/Vosko_2049" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a>
   
 
   
   
-    <a href="http://www.linkedin.com/in/lenpaul/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-  
-
-  
-  
-    <a href="mailto:l.nguyen.paul@gmail.com" target="_blank"><i class="fa fa-envelope" aria-hidden="true"></i></a>
+    <a href="mailto:boscopsanudo@gmail.com" target="_blank"><i class="fa fa-envelope" aria-hidden="true"></i></a>
   
 
   
@@ -201,7 +193,7 @@ curl <span class="nt">-I</span> http://localhost:8080
     <a href="/actividad21-2A/feed.xml"><i class="fa fa-rss-square" aria-hidden="true"></i></a>
   
 
-  <div class="footer-description"><a href="/">Actividad21-2A | a minimalist Jekyll theme by Bosco Perez</a></div>
+  <div class="footer-description"><a href="/actividad21-2A/">Apuntes de IAW | Apuntes de IAW: servidores web, contenedores y despliegue by Bosco Pérez Sañudo</a></div>
 </footer>
 
     </div>

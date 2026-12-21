@@ -1,40 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 	<channel>
-		<title>Actividad21-2A</title>
-		<description>a minimalist Jekyll theme</description>
+		<title>Apuntes de IAW</title>
+		<description>Apuntes de IAW: servidores web, contenedores y despliegue</description>
 		<link></link>
 		<atom:link href="/rss-feed.xml" rel="self" type="application/rss+xml" />
 		
 			<item>
-				<title>Instalar Apache en Ubuntu Server</title>
-				
-				
-					<description>&lt;p&gt;En esta práctica instalamos el servidor web Apache y comprobamos que responde en el puerto 80.&lt;/p&gt;
-</description>
-				
-				<pubDate>Wed, 18 Nov 2026 11:00:00 +0100</pubDate>
-				<link>https://vosko2049.github.io/instalar-apache-en-ubuntu</link>
-				<guid isPermaLink="true">https://vosko2049.github.io/instalar-apache-en-ubuntu</guid>
-			</item>
-		
-			<item>
 				<title>Mi primer contenedor Docker</title>
 				
+					<dc:creator>Bosco Pérez Sañudo</dc:creator>
 				
-					<description>&lt;p&gt;&lt;img src=&quot;/actividad21-2A/assets/images/posts/docker/portada-docker.jpg&quot; alt=&quot;page.imagen_alt&quot; /&gt; 
+				
+					<description>&lt;p&gt;&lt;img src=&quot;/actividad21-2A/assets/img/docker.svg&quot; alt=&quot;Portada del post sobre Docker&quot; /&gt; 
 Levantamos un servidor Nginx dentro de un contenedor en un solo comando.&lt;/p&gt;
 &lt;h2 id=&quot;arrancar-el-contenedor&quot;&gt;Arrancar el contenedor&lt;/h2&gt;
 &lt;div class=&quot;language-bash highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;docker run &lt;span class=&quot;nt&quot;&gt;-d&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;--name&lt;/span&gt; web &lt;span class=&quot;nt&quot;&gt;-p&lt;/span&gt; 8080:80 nginx
 curl &lt;span class=&quot;nt&quot;&gt;-I&lt;/span&gt; http://localhost:8080
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;h2 id=&quot;cómo-funciona&quot;&gt;Cómo funciona&lt;/h2&gt;
-&lt;p&gt;(insertar imágen docker-arquitectura.png).&lt;/p&gt;
+&lt;p&gt;El contenedor ejecuta Nginx y publica su puerto 80 en el puerto 8080 del equipo anfitrión.&lt;/p&gt;
 </description>
 				
 				<pubDate>Thu, 15 Oct 2026 21:00:00 +0200</pubDate>
 				<link>https://vosko2049.github.io/mi-primer-contenedor-docker</link>
 				<guid isPermaLink="true">https://vosko2049.github.io/mi-primer-contenedor-docker</guid>
+			</item>
+		
+			<item>
+				<title>Instalar Apache en Ubuntu Server</title>
+				
+					<dc:creator>Bosco Pérez Sañudo</dc:creator>
+				
+				
+					<description>&lt;p&gt;En esta práctica instalamos el servidor web Apache y comprobamos que responde en el puerto 80.&lt;/p&gt;
+</description>
+				
+				<pubDate>Thu, 01 Oct 2026 12:00:00 +0200</pubDate>
+				<link>https://vosko2049.github.io/instalar-apache-en-ubuntu</link>
+				<guid isPermaLink="true">https://vosko2049.github.io/instalar-apache-en-ubuntu</guid>
 			</item>
 		
 	</channel>
