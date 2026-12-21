@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
-<loc>http://iaw-actividad-2b-perez-bosco.s3-website-us-east-1.amazonaws.com/mi-primer-contenedor-docker</loc>
+<loc>https://vosko2049.github.io/actividad21-2A/mi-primer-contenedor-docker</loc>
 <lastmod>2026-10-15T21:00:00+02:00</lastmod>
 </url>
 <url>
-<loc>http://iaw-actividad-2b-perez-bosco.s3-website-us-east-1.amazonaws.com/instalar-apache-en-ubuntu</loc>
+<loc>https://vosko2049.github.io/actividad21-2A/instalar-apache-en-ubuntu</loc>
 <lastmod>2026-11-18T11:00:00+01:00</lastmod>
 </url>
 <url>
-<loc>http://iaw-actividad-2b-perez-bosco.s3-website-us-east-1.amazonaws.com/about</loc>
+<loc>https://vosko2049.github.io/actividad21-2A/about</loc>
 </url>
 <url>
-<loc>http://iaw-actividad-2b-perez-bosco.s3-website-us-east-1.amazonaws.com/contact</loc>
+<loc>https://vosko2049.github.io/actividad21-2A/contact</loc>
 </url>
 <url>
-<loc>http://iaw-actividad-2b-perez-bosco.s3-website-us-east-1.amazonaws.com/</loc>
+<loc>https://vosko2049.github.io/actividad21-2A/</loc>
 </url>
 <url>
-<loc>http://iaw-actividad-2b-perez-bosco.s3-website-us-east-1.amazonaws.com/writing</loc>
+<loc>https://vosko2049.github.io/actividad21-2A/writing</loc>
 </url>
 </urlset>

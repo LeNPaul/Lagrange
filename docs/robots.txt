@@ -1,1 +1,1 @@
-Sitemap: http://iaw-actividad-2b-perez-bosco.s3-website-us-east-1.amazonaws.com/sitemap.xml
+Sitemap: https://vosko2049.github.io/actividad21-2A/sitemap.xml
