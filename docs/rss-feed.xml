@@ -13,16 +13,16 @@
 					<description>&lt;p&gt;En esta práctica instalamos el servidor web Apache y comprobamos que responde en el puerto 80.&lt;/p&gt;
 </description>
 				
-				<pubDate>Wed, 18 Nov 2026 10:00:00 +0000</pubDate>
-				<link>https://vosko2049.github.io/instalar-apache-en-ubuntu</link>
-				<guid isPermaLink="true">https://vosko2049.github.io/instalar-apache-en-ubuntu</guid>
+				<pubDate>Wed, 18 Nov 2026 11:00:00 +0100</pubDate>
+				<link>http://iaw-actividad-2b-perez-bosco.s3-website-us-east-1.amazonaws.com/instalar-apache-en-ubuntu</link>
+				<guid isPermaLink="true">http://iaw-actividad-2b-perez-bosco.s3-website-us-east-1.amazonaws.com/instalar-apache-en-ubuntu</guid>
 			</item>
 		
 			<item>
 				<title>Mi primer contenedor Docker</title>
 				
 				
-					<description>&lt;p&gt;&lt;img src=&quot;/actividad21-2A/assets/images/posts/docker/portada-docker.jpg&quot; alt=&quot;page.imagen_alt&quot; /&gt; 
+					<description>&lt;p&gt;&lt;img src=&quot;/assets/images/posts/docker/portada-docker.jpg&quot; alt=&quot;page.imagen_alt&quot; /&gt; 
 Levantamos un servidor Nginx dentro de un contenedor en un solo comando.&lt;/p&gt;
 &lt;h2 id=&quot;arrancar-el-contenedor&quot;&gt;Arrancar el contenedor&lt;/h2&gt;
 &lt;div class=&quot;language-bash highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;docker run &lt;span class=&quot;nt&quot;&gt;-d&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;--name&lt;/span&gt; web &lt;span class=&quot;nt&quot;&gt;-p&lt;/span&gt; 8080:80 nginx
@@ -32,9 +32,9 @@ curl &lt;span class=&quot;nt&quot;&gt;-I&lt;/span&gt; http://localhost:8080
 &lt;p&gt;(insertar imágen docker-arquitectura.png).&lt;/p&gt;
 </description>
 				
-				<pubDate>Thu, 15 Oct 2026 19:00:00 +0000</pubDate>
-				<link>https://vosko2049.github.io/mi-primer-contenedor-docker</link>
-				<guid isPermaLink="true">https://vosko2049.github.io/mi-primer-contenedor-docker</guid>
+				<pubDate>Thu, 15 Oct 2026 21:00:00 +0200</pubDate>
+				<link>http://iaw-actividad-2b-perez-bosco.s3-website-us-east-1.amazonaws.com/mi-primer-contenedor-docker</link>
+				<guid isPermaLink="true">http://iaw-actividad-2b-perez-bosco.s3-website-us-east-1.amazonaws.com/mi-primer-contenedor-docker</guid>
 			</item>
 		
 	</channel>
