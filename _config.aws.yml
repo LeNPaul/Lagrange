@@ -8,3 +8,5 @@ destination: _site
 exclude:
   - vendor
   - docs
+# S3 no resuelve URLs sin extensión: los enlaces a los posts deben llevar .html
+permalink: /:title.html
