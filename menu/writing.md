@@ -1,5 +1,5 @@
 ---
 layout: archive
-title: Writing
+title: Artículos
 permalink: /writing
 ---

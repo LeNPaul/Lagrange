@@ -1,0 +1,12 @@
+# Configuración para AWS (ejercicio 2B): Amplify no está permitido con los permisos de alumno,
+# así que el sitio se despliega en un bucket S3 con alojamiento web estático.
+# Se combina con _config.yml: bundle exec jekyll build --config _config.yml,_config.aws.yml
+# En Amplify el sitio vive en la raíz del dominio, sin subcarpeta.
+baseurl: ""
+url: "http://iaw-actividad-2b-perez-bosco.s3-website-us-east-1.amazonaws.com"
+destination: _site
+exclude:
+  - vendor
+  - docs
+# S3 no resuelve URLs sin extensión: los enlaces a los posts deben llevar .html
+permalink: /:title.html

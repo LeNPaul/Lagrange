@@ -14,16 +14,31 @@
 paginate:            5
 
 # Build settings
+url: "https://vosko2049.github.io"
+baseurl: "/actividad21-2A"
+destination: docs
 markdown:            kramdown
 highlighter:         rouge
 permalink:           /:title
 plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
 
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
-title:		           'Lagrange'
-description:	       'a minimalist Jekyll theme'
-author:              'Paul Le'
+title:               'Apuntes de IAW'
+lang:                es
+timezone:            Europe/Madrid
+description:       'Apuntes de IAW: servidores web, contenedores y despliegue'
+author:              'Bosco Pérez Sañudo'
 
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
 #feed:
 #  path: rss-feed.xml
+
+exclude:
+  - amplify.yml
+  - _config.aws.yml
+  - vendor
+  - README.md
+  - LICENSE.md
+  - lagrange.gemspec
+  - Gemfile
+  - Gemfile.lock
